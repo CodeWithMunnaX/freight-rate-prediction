@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+given/
+# Spotter supplies these files; copy them into data/.
+data/train_test.csv
+data/validation.csv

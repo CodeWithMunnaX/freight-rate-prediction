@@ -1,0 +1,185 @@
+{
+  "holdout": {
+    "test": "2025-09-01 to 2025-10-31",
+    "train_loads": 38477,
+    "test_loads": 9379,
+    "wrong_test_labels": 144,
+    "model": {
+      "mae": 40.6,
+      "mape_pct": 1.75,
+      "rmse": 58.75
+    },
+    "lane_baseline": {
+      "mae": 96.76,
+      "mape_pct": 4.17,
+      "rmse": 228.08
+    },
+    "model_with_wrong_labels_kept": {
+      "mae": 96.66,
+      "mape_pct": 4.27,
+      "rmse": 630.55
+    }
+  },
+  "by_month": [
+    {
+      "test": "2025-05-01 to 2025-05-31",
+      "train_loads": 19110,
+      "test_loads": 4851,
+      "wrong_test_labels": 62,
+      "model": {
+        "mae": 38.2,
+        "mape_pct": 1.56,
+        "rmse": 55.88
+      },
+      "lane_baseline": {
+        "mae": 158.27,
+        "mape_pct": 6.77,
+        "rmse": 437.94
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 83.54,
+        "mape_pct": 4.1,
+        "rmse": 553.77
+      }
+    },
+    {
+      "test": "2025-06-01 to 2025-06-30",
+      "train_loads": 24023,
+      "test_loads": 4720,
+      "wrong_test_labels": 63,
+      "model": {
+        "mae": 41.55,
+        "mape_pct": 1.68,
+        "rmse": 61.54
+      },
+      "lane_baseline": {
+        "mae": 164.67,
+        "mape_pct": 7.17,
+        "rmse": 262.39
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 103.92,
+        "mape_pct": 3.69,
+        "rmse": 696.95
+      }
+    },
+    {
+      "test": "2025-07-01 to 2025-07-31",
+      "train_loads": 28806,
+      "test_loads": 4847,
+      "wrong_test_labels": 65,
+      "model": {
+        "mae": 40.64,
+        "mape_pct": 1.73,
+        "rmse": 58.28
+      },
+      "lane_baseline": {
+        "mae": 128.02,
+        "mape_pct": 5.31,
+        "rmse": 415.6
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 94.74,
+        "mape_pct": 3.88,
+        "rmse": 624.85
+      }
+    },
+    {
+      "test": "2025-08-01 to 2025-08-31",
+      "train_loads": 33718,
+      "test_loads": 4691,
+      "wrong_test_labels": 68,
+      "model": {
+        "mae": 36.52,
+        "mape_pct": 1.57,
+        "rmse": 53.68
+      },
+      "lane_baseline": {
+        "mae": 112.36,
+        "mape_pct": 4.77,
+        "rmse": 324.74
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 86.67,
+        "mape_pct": 4.02,
+        "rmse": 612.88
+      }
+    },
+    {
+      "test": "2025-09-01 to 2025-09-30",
+      "train_loads": 38477,
+      "test_loads": 4606,
+      "wrong_test_labels": 64,
+      "model": {
+        "mae": 41.18,
+        "mape_pct": 1.76,
+        "rmse": 60.24
+      },
+      "lane_baseline": {
+        "mae": 97.65,
+        "mape_pct": 4.14,
+        "rmse": 231.26
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 92.52,
+        "mape_pct": 3.82,
+        "rmse": 612.24
+      }
+    },
+    {
+      "test": "2025-10-01 to 2025-10-31",
+      "train_loads": 43147,
+      "test_loads": 4773,
+      "wrong_test_labels": 80,
+      "model": {
+        "mae": 39.2,
+        "mape_pct": 1.7,
+        "rmse": 56.26
+      },
+      "lane_baseline": {
+        "mae": 91.48,
+        "mape_pct": 4.03,
+        "rmse": 214.57
+      },
+      "model_with_wrong_labels_kept": {
+        "mae": 99.82,
+        "mape_pct": 4.67,
+        "rmse": 647.4
+      }
+    }
+  ],
+  "new_cities": {
+    "loads": 1718,
+    "mae": 47.31,
+    "mape_pct": 1.93,
+    "rmse": 65.68
+  },
+  "average_month_mape_pct": 1.67,
+  "final_model": {
+    "loads": 47323,
+    "dropped_labels": 677,
+    "weights": {
+      "log_distance": -0.1223,
+      "weight": 0.037,
+      "weight_squared": -0.0012,
+      "log_market": 0.153,
+      "years": 0.0722,
+      "quarter_end": 0.0396,
+      "distance_bend_0": -0.0378,
+      "distance_bend_1": 0.0008,
+      "distance_bend_2": 0.0228,
+      "distance_bend_3": 0.0096,
+      "distance_bend_4": 0.0133,
+      "distance_bend_5": 0.0299,
+      "distance_bend_6": 0.0103,
+      "distance_bend_7": 0.017,
+      "Dry Van": 1.2021,
+      "Flatbed": 1.2835,
+      "Flatbed x weight": 0.0001,
+      "Flatbed x distance": -0.0001,
+      "Reefer": 1.3265,
+      "Reefer x weight": -0.0001,
+      "Reefer x distance": -0.0004
+    }
+  }
+}
